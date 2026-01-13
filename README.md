@@ -1,6 +1,6 @@
 ## Un autre dépôt absurde lié aux pédales de guitare
 
-La pédale de guitare numérique [basée sur RP2354 et TAC5112](https://github.com/torvalds/GuitarPedal) fonctionne effectivement, même si je ne suis pas ravi de certains de mes choix d'interface analogique (notamment les potentiomètres, et je commence à détester le commutateur au pied cliquable, même si j'apprécie qu'il serve également de sélecteur de démarrage pour la programmation).
+La pédale de guitare numérique [basée sur RP2354 et TAC5112]([https://github.com/torvalds/GuitarPedal](https://github.com/artemis62820/artemis62820-pedale-de-guitare)) fonctionne effectivement, même si je ne suis pas ravi de certains de mes choix d'interface analogique (notamment les potentiomètres, et je commence à détester le commutateur au pied cliquable, même si j'apprécie qu'il serve également de sélecteur de démarrage pour la programmation).
 
 Mais tandis que la conception matérielle est archivée pendant que je médite sur les mystères de la vie et des interfaces utilisateur physiques, je continue d'étudier les effets numériques en parallèle. Cependant, pour l'instant, je me dis simplement : « Puisque tout est numérique, simulons-le et ne nous préoccupons pas trop du matériel. »
 
